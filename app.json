@@ -3,7 +3,7 @@
   "slug": "voiajor",
   "name": "VOIAJOR — Voyager 1 și 2, de la lansare în viitorul îndepărtat",
   "version": "1.3.3",
-  "updated": "2026-11-20",
+  "updated": "2026-11-22",
   "description": "Simulare detaliată a traseului sondelor Voyager 1 și 2, din 1977 până peste un miliard de ani, la orice scară.",
   "egress": [],
   "permissions": [
@@ -13,8 +13,8 @@
   "storageKeys": [
     "voiajor.lang"
   ],
-  "sizeBytes": 621253,
-  "sha256": "cd0f6898f2b70d5abbf0ee2fc152b3c39ae882f50bf28389f85a21ab6d56b16a",
+  "sizeBytes": 621313,
+  "sha256": "48c0d69292dff5f4647d6a1ae73c87d6184da871ffc1eee5bd6dc457a7136c88",
   "csp": {
     "present": true,
     "directives": {
@@ -24,7 +24,8 @@
       "img-src": "data: blob:",
       "connect-src": "'none'",
       "base-uri": "'none'",
-      "form-action": "'none'"
+      "form-action": "'none'",
+      "upgrade-insecure-requests": "''"
     },
     "scriptInline": "hash",
     "connect": "'none'"
