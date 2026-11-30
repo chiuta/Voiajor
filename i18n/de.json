@@ -379,5 +379,9 @@
  "tour.u3.t": "Sirius (in ~300 000 Jahren)",
  "tour.u3.x": "Voyager 2 passiert Sirius, den hellsten Stern am Himmel, in wenigen Lichtjahren Abstand (NASA nennt ~4,3 Lj; mein Modell ~6). Sie besucht ihn nicht — sie zieht nur vorbei.",
  "tour.u4.t": "Eine Million Jahre",
- "tour.u4.x": "In einer Million Jahren haben sich die Sonne und ihre Nachbarn über den Himmel verteilt; die Sonden sind verlorene Punkte unter den Sternen, Dutzende Lj von ihrem Start entfernt."
+ "tour.u4.x": "In einer Million Jahren haben sich die Sonne und ihre Nachbarn über den Himmel verteilt; die Sonden sind verlorene Punkte unter den Sternen, Dutzende Lj von ihrem Start entfernt.",
+ "rel.t": "Siehe auch",
+ "rel.n": "Schwester-Apps zur selben Mission, ebenfalls offline und ohne Konto. Es sind einfache Links auf andere Seiten: Diese App sendet keine Netzwerkanfrage und übermittelt nichts. (KI-unterstützter Text.)",
+ "rel.brazda": "BRAZDA — Decoder der Voyager-Goldplatte",
+ "rel.odiseea": "ODISEEA — Dokumentarfilm über Voyager 1 und 2 (2D / 3D SBS)"
 }

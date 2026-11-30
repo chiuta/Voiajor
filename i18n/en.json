@@ -379,5 +379,9 @@
  "tour.u3.t": "Sirius (in ~300,000 years)",
  "tour.u3.x": "Voyager 2 passes Sirius, the brightest star in our sky, a few light-years away (NASA cites ~4.3 ly; my model gives ~6). It does not visit it — it only drifts by.",
  "tour.u4.t": "One million years",
- "tour.u4.x": "In a million years the Sun and its neighbours have spread across the sky; the probes are now specks among the stars, tens of light-years from where they started."
+ "tour.u4.x": "In a million years the Sun and its neighbours have spread across the sky; the probes are now specks among the stars, tens of light-years from where they started.",
+ "rel.t": "See also",
+ "rel.n": "Sister apps about the same mission, equally offline and account-free. These are plain links to other pages: this app makes no network request and sends nothing. (Text AI-assisted.)",
+ "rel.brazda": "BRAZDA — decoder for the Voyager Golden Record",
+ "rel.odiseea": "ODISEEA — documentary on Voyager 1 and 2 (2D / 3D SBS)"
 }

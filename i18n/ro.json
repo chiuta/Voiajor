@@ -379,5 +379,9 @@
  "tour.u3.t": "Sirius (peste ~300 000 de ani)",
  "tour.u3.x": "Voyager 2 trece pe lângă Sirius, cea mai strălucitoare stea de pe cer, la câțiva ani-lumină (NASA citează ~4,3 a.l.; modelul meu dă ~6). Nu o vizitează — doar o ocolește.",
  "tour.u4.t": "Un milion de ani",
- "tour.u4.x": "Peste un milion de ani, Soarele și vecinii lui s-au răspândit pe cer; sondele sunt acum stele pierdute printre stele, la zeci de a.l. de locul unde au pornit."
+ "tour.u4.x": "Peste un milion de ani, Soarele și vecinii lui s-au răspândit pe cer; sondele sunt acum stele pierdute printre stele, la zeci de a.l. de locul unde au pornit.",
+ "rel.t": "Vezi și",
+ "rel.n": "Aplicații surori despre aceeași misiune, la fel de offline și fără cont. Sunt simple trimiteri către alte pagini: această aplicație nu face nicio cerere de rețea și nu trimite nimic.",
+ "rel.brazda": "BRAZDA — decodorul Discului de Aur Voyager",
+ "rel.odiseea": "ODISEEA — documentar despre Voyager 1 și 2 (2D / 3D SBS)"
 }

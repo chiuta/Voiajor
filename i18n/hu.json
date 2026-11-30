@@ -379,5 +379,9 @@
  "tour.u3.t": "Szíriusz (~300 000 év múlva)",
  "tour.u3.x": "A Voyager 2 néhány fényévre halad el a Szíriusz mellett, az égbolt legfényesebb csillaga mellett (a NASA ~4,3 fényévet említ; a modellem ~6-ot ad). Nem látogatja meg — csak elsodródik mellette.",
  "tour.u4.t": "Egymillió év",
- "tour.u4.x": "Egymillió év múlva a Nap és szomszédai szétszóródtak az égen; a szondák elveszett pontok a csillagok között, az indulásuk helyétől tíz-húsz fényévre."
+ "tour.u4.x": "Egymillió év múlva a Nap és szomszédai szétszóródtak az égen; a szondák elveszett pontok a csillagok között, az indulásuk helyétől tíz-húsz fényévre.",
+ "rel.t": "Lásd még",
+ "rel.n": "Testvéralkalmazások ugyanarról a küldetésről, ugyanúgy offline és fiók nélkül. Egyszerű hivatkozások más oldalakra: ez az alkalmazás nem küld hálózati kérést, és semmit sem továbbít. (MI-vel segített szöveg.)",
+ "rel.brazda": "BRAZDA — a Voyager aranylemezének dekódolója",
+ "rel.odiseea": "ODISEEA — dokumentumfilm a Voyager–1-ről és –2-ről (2D / 3D SBS)"
 }

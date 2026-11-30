@@ -379,5 +379,9 @@
  "tour.u3.t": "Sirius (dans ~300 000 ans)",
  "tour.u3.x": "Voyager 2 passe près de Sirius, l’étoile la plus brillante du ciel, à quelques années-lumière (la NASA cite ~4,3 al ; mon modèle donne ~6). Elle ne la visite pas — elle ne fait que la frôler.",
  "tour.u4.t": "Un million d’années",
- "tour.u4.x": "Dans un million d’années, le Soleil et ses voisins se sont dispersés dans le ciel ; les sondes sont des points perdus parmi les étoiles, à des dizaines d’al de leur point de départ."
+ "tour.u4.x": "Dans un million d’années, le Soleil et ses voisins se sont dispersés dans le ciel ; les sondes sont des points perdus parmi les étoiles, à des dizaines d’al de leur point de départ.",
+ "rel.t": "À voir aussi",
+ "rel.n": "Applications sœurs sur la même mission, tout aussi hors ligne et sans compte. Ce sont de simples liens vers d’autres pages : cette application n’émet aucune requête réseau et n’envoie rien. (Texte assisté par IA.)",
+ "rel.brazda": "BRAZDA — décodeur du Disque d’or de Voyager",
+ "rel.odiseea": "ODISEEA — documentaire sur Voyager 1 et 2 (2D / 3D SBS)"
 }

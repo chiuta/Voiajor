@@ -379,5 +379,9 @@
  "tour.u3.t": "Sírio (daqui a ~300 000 anos)",
  "tour.u3.x": "A Voyager 2 passa perto de Sírio, a estrela mais brilhante do céu, a poucos anos-luz (a NASA cita ~4,3 al; o meu modelo dá ~6). Não a visita — apenas passa ao largo.",
  "tour.u4.t": "Um milhão de anos",
- "tour.u4.x": "Daqui a um milhão de anos o Sol e os seus vizinhos espalharam-se pelo céu; as sondas são pontos perdidos entre as estrelas, a dezenas de al de onde partiram."
+ "tour.u4.x": "Daqui a um milhão de anos o Sol e os seus vizinhos espalharam-se pelo céu; as sondas são pontos perdidos entre as estrelas, a dezenas de al de onde partiram.",
+ "rel.t": "Veja também",
+ "rel.n": "Aplicações irmãs sobre a mesma missão, igualmente offline e sem conta. São simples ligações para outras páginas: esta aplicação não faz nenhum pedido de rede e não envia nada. (Texto assistido por IA.)",
+ "rel.brazda": "BRAZDA — descodificador do Disco de Ouro da Voyager",
+ "rel.odiseea": "ODISEEA — documentário sobre as Voyager 1 e 2 (2D / 3D SBS)"
 }

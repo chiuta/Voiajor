@@ -1,5 +1,10 @@
 # Jurnal de modificări — VOIAJOR
 
+## Nelansat — 2026-11-30
+
+- Secțiune nouă „Vezi și” în panoul de opțiuni, în 8 limbi, cu trimiteri către BRAZDA și ODISEEA (aplicații surori despre aceeași misiune). Sunt simple legături: aplicația nu face nicio cerere de rețea nouă. Textele neromâne sunt asistate de IA.
+
+
 ## 1.3.3 — 2026-11-20
 
 - fff-kit 1.8.1: când `localStorage`/`sessionStorage` aruncă sau lipsesc (cookie-uri și date de site blocate, WebView fără stocare, `<iframe sandbox>`), kitul pune în loc o stocare în memorie, iar pagina pornește în loc să se oprească; datele nu se păstrează după închiderea paginii
