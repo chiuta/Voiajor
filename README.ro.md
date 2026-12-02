@@ -35,6 +35,6 @@ Deschide `index.html` în orice browser modern — fără instalare, fără reț
 
 ## Licență și credite
 
-MIT © 2026 Alexandru-Ionuț Chiuță (Alexio). Date despre misiune: NASA/JPL.
+Apache-2.0 © 2026 Alexandru-Ionuț Chiuță (Alexio). Date despre misiune: NASA/JPL.
 
 Susține proiectul: https://buymeacoffee.com/echo.of.the.strings

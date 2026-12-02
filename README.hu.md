@@ -35,6 +35,6 @@ A `node tests/model.test.js` ellenőrzi a modellt (bolygók, elhaladások, 2026-
 
 ## Licenc és köszönet
 
-MIT © 2026 Alexandru-Ionuț Chiuță (Alexio). Küldetési adatok: NASA/JPL.
+Apache-2.0 © 2026 Alexandru-Ionuț Chiuță (Alexio). Küldetési adatok: NASA/JPL.
 
 Támogasd a projektet: https://buymeacoffee.com/echo.of.the.strings

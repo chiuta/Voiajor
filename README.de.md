@@ -35,6 +35,6 @@ Version: 1.3.1 · Letzte Aktualisierung: 2026-11-15
 
 ## Lizenz und Nachweise
 
-MIT © 2026 Alexandru-Ionuț Chiuță (Alexio). Missionsdaten: NASA/JPL.
+Apache-2.0 © 2026 Alexandru-Ionuț Chiuță (Alexio). Missionsdaten: NASA/JPL.
 
 Das Projekt unterstützen: https://buymeacoffee.com/echo.of.the.strings

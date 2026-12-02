@@ -35,6 +35,6 @@ Apri `index.html` in un browser moderno — senza installazione né rete. Online
 
 ## Licenza e crediti
 
-MIT © 2026 Alexandru-Ionuț Chiuță (Alexio). Dati della missione: NASA/JPL.
+Apache-2.0 © 2026 Alexandru-Ionuț Chiuță (Alexio). Dati della missione: NASA/JPL.
 
 Sostieni il progetto: https://buymeacoffee.com/echo.of.the.strings
