@@ -1,5 +1,9 @@
 # Jurnal de modificări — VOIAJOR
 
+## 1.3.5 — 2026-12-13
+
+- Pasul de timp al animației nu mai poate fi negativ sau nedefinit: pe un dispozitiv lent (sau la revenirea într-un tab), primul cadru putea primi un moment anterior pornirii, scara automată exploda și desenul se oprea cu o eroare de canvas (audit 2026-12-13)
+
 ## 1.3.4 — 2026-11-30
 
 fff-kit 1.8.2 + fff-texturi 1.2.0: bara de distribuire strânsă implicit pe orice ecran; «Buy Me a Coffee» apare după câteva minute de utilizare activă, fără să acopere alte elemente; contrast garantat (WCAG) pentru textul de pe texturile fractale.
