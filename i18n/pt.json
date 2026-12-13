@@ -75,6 +75,7 @@
  "t.rate": "Velocidade do tempo",
  "t.more": "Recolher / expandir controlos",
  "a.start": "Voltar ao lançamento",
+ "a.cv": "Vista da simulação. As setas rodam a vista, mais e menos ampliam ou reduzem.",
  "a.go": "Ir para um momento específico",
  "a.more": "Recolher ou expandir os controlos",
  "a.time": "Tempo: do lançamento a mil milhões de anos",

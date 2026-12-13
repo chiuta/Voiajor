@@ -1,5 +1,10 @@
 # Jurnal de modificări — VOIAJOR
 
+## Neversionat — 2026-12-13
+
+- Accesibilitate: vederea de simulare e focalizabilă și se controlează de la tastatură (săgeți = rotire, + / − = zoom), cu etichetă ARIA în 8 limbi și contur de focus
+- Teste: tests/keyboard.test.mjs
+
 ## 1.3.5 — 2026-12-13
 
 - Pasul de timp al animației nu mai poate fi negativ sau nedefinit: pe un dispozitiv lent (sau la revenirea într-un tab), primul cadru putea primi un moment anterior pornirii, scara automată exploda și desenul se oprea cu o eroare de canvas (audit 2026-12-13)

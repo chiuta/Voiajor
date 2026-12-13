@@ -75,6 +75,7 @@
  "t.rate": "Velocidad del tiempo",
  "t.more": "Contraer / expandir los controles",
  "a.start": "Volver al lanzamiento",
+ "a.cv": "Vista de la simulación. Las flechas giran la vista, más y menos acercan o alejan.",
  "a.go": "Ir a un momento concreto",
  "a.more": "Contraer o expandir los controles",
  "a.time": "Tiempo: del lanzamiento a mil millones de años",

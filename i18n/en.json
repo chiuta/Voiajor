@@ -75,6 +75,7 @@
  "t.rate": "Time speed",
  "t.more": "Collapse / expand controls",
  "a.start": "Back to launch",
+ "a.cv": "Simulation view. Arrow keys rotate the view, plus and minus zoom.",
  "a.go": "Go to a specific moment",
  "a.more": "Collapse or expand controls",
  "a.time": "Time: from launch to one billion years",

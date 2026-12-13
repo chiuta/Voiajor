@@ -75,6 +75,7 @@
  "t.rate": "Vitesse du temps",
  "t.more": "Réduire / développer les commandes",
  "a.start": "Retour au lancement",
+ "a.cv": "Vue de la simulation. Les flèches font pivoter la vue, plus et moins zooment.",
  "a.go": "Aller à un instant précis",
  "a.more": "Réduire ou développer les commandes",
  "a.time": "Temps : du lancement à un milliard d’années",

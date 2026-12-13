@@ -75,6 +75,7 @@
  "t.rate": "Zeitgeschwindigkeit",
  "t.more": "Steuerung ein- / ausklappen",
  "a.start": "Zurück zum Start",
+ "a.cv": "Simulationsansicht. Pfeiltasten drehen die Ansicht, Plus und Minus zoomen.",
  "a.go": "Zu einem bestimmten Zeitpunkt",
  "a.more": "Steuerung ein- oder ausklappen",
  "a.time": "Zeit: vom Start bis eine Milliarde Jahre",

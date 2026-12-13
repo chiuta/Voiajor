@@ -75,6 +75,7 @@
  "t.rate": "Az idő sebessége",
  "t.more": "Vezérlők összecsukása / kinyitása",
  "a.start": "Vissza a kilövéshez",
+ "a.cv": "Szimulációs nézet. A nyílbillentyűk forgatják a nézetet, a plusz és a mínusz nagyít vagy kicsinyít.",
  "a.go": "Ugrás egy adott pillanatra",
  "a.more": "Vezérlők összecsukása vagy kinyitása",
  "a.time": "Idő: a kilövéstől egymilliárd évig",

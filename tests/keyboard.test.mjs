@@ -1,0 +1,24 @@
+// VOIAJOR — control de la tastatură al vederii (săgeți = rotire, +/− = zoom), etichetă ARIA în 8 limbi. Rulare: node tests/keyboard.test.mjs
+import {createRequire} from 'node:module'; import path from 'node:path'; import fs from 'node:fs'; import {fileURLToPath} from 'node:url';
+const require = createRequire(process.env.PW_ROOT || import.meta.url);
+const {chromium} = require('playwright');
+const dir = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
+let bad = 0; const ok = (c, n) => { console.log((c ? '  ok   ' : '  FAIL ') + n); if (!c) bad++; };
+const br = await chromium.launch({args: ['--no-sandbox']});
+const pg = await br.newPage({viewport: {width: 1200, height: 800}}); const errs = [];
+pg.on('pageerror', (e) => errs.push(String(e)));
+await pg.goto('file://' + path.join(dir, 'index.html') + '?lang=en#voiajor-test'); await pg.waitForTimeout(800);
+const get = () => pg.evaluate(() => ({yaw: __voiajor.S.yaw, pitch: __voiajor.S.pitch, w: __voiajor.S.logW}));
+await pg.focus('#cv');
+const a = await get();
+await pg.keyboard.press('ArrowLeft'); let b = await get(); ok(b.yaw > a.yaw, 'săgeată stânga rotește');
+await pg.keyboard.press('ArrowRight'); await pg.keyboard.press('ArrowRight'); b = await get(); ok(b.yaw < a.yaw, 'săgeată dreapta rotește invers');
+for (let i = 0; i < 40; i++) await pg.keyboard.press('ArrowDown'); b = await get(); ok(b.pitch <= 1.55 + 1e-9, 'înclinarea e limitată la 1,55 rad');
+const w0 = (await get()).w; await pg.keyboard.press('+'); const w1 = (await get()).w; ok(w1 < w0, '+ mărește (logW scade)');
+await pg.keyboard.press('-'); await pg.keyboard.press('-'); ok((await get()).w > w1, '− micșorează');
+for (let i = 0; i < 100; i++) await pg.keyboard.press('-'); ok((await get()).w <= 15.6 + 1e-9, 'zoom limitat superior');
+ok(await pg.evaluate(() => document.getElementById('cv').getAttribute('aria-label') && document.getElementById('cv').tabIndex === 0), 'canvas focalizabil, cu aria-label');
+const html = fs.readFileSync(path.join(dir, 'index.html'), 'utf8');
+ok((html.match(/"a\.cv":"/g) || []).length === 8, 'a.cv în toate cele 8 limbi');
+ok(errs.length === 0, 'fără erori JS: ' + errs[0]);
+await br.close(); process.exit(bad ? 1 : 0);
