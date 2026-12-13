@@ -8,7 +8,7 @@
  "tab.ev": "Evenimente",
  "tab.stars": "Stele",
  "tab.about": "Despre",
- "tel.note": "Mărimile se referă la momentul simulat. După 2026 totul este extrapolare.",
+ "tel.note": "Mărimile se referă la momentul simulat. După 2026 totul este extrapolare. Limită: model didactic (conice îmbinate), calibrat pe cifre publice (nu validare independentă); pozițiile nu sunt comparabile cu JPL Horizons.",
  "ev.all": "Ambele",
  "ev.both": "Ambele sonde",
  "st.h1": "Cele mai mici distanțe de apropiere de stele (model, din 2026 încolo)",

@@ -8,7 +8,7 @@
  "tab.ev": "Ereignisse",
  "tab.stars": "Sterne",
  "tab.about": "Info",
- "tel.note": "Die Werte beziehen sich auf den simulierten Zeitpunkt. Nach 2026 ist alles Extrapolation.",
+ "tel.note": "Die Werte beziehen sich auf den simulierten Zeitpunkt. Nach 2026 ist alles Extrapolation. Einschränkung: didaktisches Modell (angeschlossene Kegelschnitte), an öffentlichen Zahlen kalibriert (keine unabhängige Validierung); die Positionen sind mit JPL Horizons nicht vergleichbar.",
  "ev.all": "Beide",
  "ev.both": "Beide Sonden",
  "st.h1": "Größte Annäherungen an Sterne (Modell, ab 2026)",

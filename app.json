@@ -13,8 +13,8 @@
   "storageKeys": [
     "voiajor.lang"
   ],
-  "sizeBytes": 644619,
-  "sha256": "a83693c97c68f7bb408f4989676d0d763013ff913072f9bdf0f0cda1ed98a7d8",
+  "sizeBytes": 645980,
+  "sha256": "f757b9f7c536c34c24b096d4dd3534005792350e7caf4d33506e9f38ae9aca98",
   "csp": {
     "present": true,
     "directives": {

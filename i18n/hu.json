@@ -8,7 +8,7 @@
  "tab.ev": "Események",
  "tab.stars": "Csillagok",
  "tab.about": "Névjegy",
- "tel.note": "Az értékek a szimulált pillanatra vonatkoznak. 2026 után minden extrapoláció.",
+ "tel.note": "Az értékek a szimulált pillanatra vonatkoznak. 2026 után minden extrapoláció. Korlát: didaktikai modell (illesztett kúpszeletek), nyilvános adatokra kalibrálva (nem független validáció); a pozíciók nem összevethetők a JPL Horizons adataival.",
  "ev.all": "Mindkettő",
  "ev.both": "Mindkét szonda",
  "st.h1": "Legkisebb távolságú csillagközeli elhaladások (modell, 2026-tól)",

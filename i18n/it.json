@@ -8,7 +8,7 @@
  "tab.ev": "Eventi",
  "tab.stars": "Stelle",
  "tab.about": "Info",
- "tel.note": "I valori si riferiscono all’istante simulato. Dopo il 2026 tutto è estrapolazione.",
+ "tel.note": "I valori si riferiscono all’istante simulato. Dopo il 2026 tutto è estrapolazione. Limite: modello didattico (coniche raccordate), calibrato su cifre pubbliche (non una validazione indipendente); le posizioni non sono confrontabili con JPL Horizons.",
  "ev.all": "Entrambe",
  "ev.both": "Entrambe le sonde",
  "st.h1": "Minime distanze di avvicinamento alle stelle (modello, dal 2026 in poi)",

@@ -8,7 +8,7 @@
  "tab.ev": "Eventos",
  "tab.stars": "Estrellas",
  "tab.about": "Acerca de",
- "tel.note": "Los valores corresponden al momento simulado. Después de 2026, todo es extrapolación.",
+ "tel.note": "Los valores corresponden al momento simulado. Después de 2026, todo es extrapolación. Límite: modelo didáctico (cónicas empalmadas), calibrado con cifras públicas (no es una validación independiente); las posiciones no son comparables con JPL Horizons.",
  "ev.all": "Ambas",
  "ev.both": "Ambas sondas",
  "st.h1": "Mayores acercamientos a estrellas (modelo, a partir de 2026)",

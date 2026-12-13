@@ -8,7 +8,7 @@
  "tab.ev": "Events",
  "tab.stars": "Stars",
  "tab.about": "About",
- "tel.note": "Values refer to the simulated moment. After 2026 everything is extrapolation.",
+ "tel.note": "Values refer to the simulated moment. After 2026 everything is extrapolation. Limitation: a didactic patched-conics model calibrated on public figures (not an independent validation); positions are not comparable to JPL Horizons.",
  "ev.all": "Both",
  "ev.both": "Both probes",
  "st.h1": "Closest approaches to stars (model, from 2026 onward)",
