@@ -13,8 +13,8 @@
   "storageKeys": [
     "voiajor.lang"
   ],
-  "sizeBytes": 675384,
-  "sha256": "2850ec8fa5be197ea2ecd8613c6d3a8bd6b3c758830a69be740e7646929cdc09",
+  "sizeBytes": 675570,
+  "sha256": "2e85c7ef6f911e8546f4d1a78e275c5ed022a6c6ab31ba83ab71fbaee0d57209",
   "csp": {
     "present": true,
     "directives": {
@@ -77,5 +77,16 @@
       "bundle"
     ]
   },
-  "selfSerializing": false
+  "selfSerializing": false,
+  "quality": {
+    "scores": {
+      "perf": 73,
+      "a11y": 100,
+      "bp": 96,
+      "seo": 92
+    },
+    "date": "2026-12-18",
+    "tool": "Lighthouse 12.8.2",
+    "note": "emulare mobil, rețea 4G încetinită, server local fără compresie"
+  }
 }
