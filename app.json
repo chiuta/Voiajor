@@ -2,30 +2,33 @@
   "schema": 1,
   "slug": "voiajor",
   "name": "VOIAJOR — Voyager 1 și 2, de la lansare în viitorul îndepărtat",
-  "version": "1.3.6",
-  "updated": "2026-12-23",
+  "version": "1.4.0",
+  "updated": "2026-12-26",
   "description": "Simulare detaliată a traseului sondelor Voyager 1 și 2, din 1977 până peste un miliard de ani, la orice scară.",
   "egress": [],
   "permissions": [
+    "serviceWorker",
     "localStorage",
     "WebGL"
   ],
   "storageKeys": [
     "voiajor.lang"
   ],
-  "sizeBytes": 681871,
-  "sha256": "e6b05aa05322e3f2b5907d91eb83c19d1d563b2605076e889d4fb242265ea6e5",
+  "sizeBytes": 686746,
+  "sha256": "40b69d6c0fd553269d62d68f0e3c81c9a9bba9ded76f257244270ba5257e5e4e",
   "csp": {
     "present": true,
     "directives": {
       "default-src": "'none'",
-      "script-src": "sha256×8",
+      "script-src": "sha256×10",
       "style-src": "'unsafe-inline'",
-      "img-src": "data: blob:",
+      "img-src": "'self' data: blob:",
       "connect-src": "'none'",
       "base-uri": "'none'",
       "form-action": "'none'",
-      "upgrade-insecure-requests": "''"
+      "upgrade-insecure-requests": "''",
+      "manifest-src": "'self'",
+      "worker-src": "'self'"
     },
     "scriptInline": "hash",
     "connect": "'none'"
@@ -44,8 +47,8 @@
       "de"
     ],
     "pwa": {
-      "manifest": false,
-      "serviceWorker": false
+      "manifest": true,
+      "serviceWorker": true
     },
     "modules": [
       "core",

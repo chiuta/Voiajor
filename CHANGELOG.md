@@ -1,5 +1,10 @@
 # Jurnal de modificări — VOIAJOR
 
+## 1.4.0 — 2026-12-26
+
+- Actualizare automată v2: bara „Este disponibilă o versiune nouă” apare în cele 8 limbi ale interfeței, versiunea nouă se caută la deschidere și la revenirea în filă, iar orice republicare a paginii (nu doar schimbarea numărului de versiune) e detectată; pagina se reîncarcă doar după „Actualizează”.
+- Instalabilă ca aplicație (PWA): manifest, icoane-monogramă și service worker; după prima deschidere funcționează și offline. Deschisă din fișier (file://) rămâne la fel ca înainte.
+
 ## 1.3.5 — 2026-12-13
 
 - Pasul de timp al animației nu mai poate fi negativ sau nedefinit: pe un dispozitiv lent (sau la revenirea într-un tab), primul cadru putea primi un moment anterior pornirii, scara automată exploda și desenul se oprea cu o eroare de canvas (audit 2026-12-13)
